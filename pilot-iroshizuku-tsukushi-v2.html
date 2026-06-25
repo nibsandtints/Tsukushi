@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pilot Iroshizuku · Tsukushi · 土筆 · Reseña completa</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Noto+Serif+JP:wght@200;300;400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --brown-deep:   #1a0d04;
+    --brown-ink:    #3d1f0a;
+    --brown-mid:    #5c2e10;
+    --brown-warm:   #7a3e18;
+    --brown-amber:  #a05a20;
+    --brown-gold:   #c87830;
+    --brown-light:  #e0a860;
+    --green-deep:   #1a3018;
+    --green-ink:    #2a5028;
+    --green-mid:    #3a6835;
+    --green-warm:   #5a8850;
+    --paper:        #f6f0e4;
+    --paper-warm:   #ede4d0;
+    --paper-mid:    #ddd0b8;
+    --paper-dark:   #c8b898;
+    --text-primary: #1e140a;
+    --text-body:    #4a3520;
+    --text-muted:   #7a6248;
+    --disc-red:     #7a1a14;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--paper);
+    color: var(--text-primary);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    background: var(--brown-deep);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 5rem 2rem 4rem;
+  }
+
+  .hero-ground {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 30%;
+    background: linear-gradient(to top, rgba(26,13,4,0.95), transparent);
+  }
+
+  .hero-glow-amber {
+    position: absolute;
+    top: 35%; left: 50%;
+    width: 500px; height: 260px;
+    background: radial-gradient(ellipse, rgba(168,90,32,0.2) 0%, transparent 68%);
+    border-radius: 50%;
+    transform: translateX(-50%);
+    animation: pulseAmber 8s ease-in-out infinite alternate;
+  }
+
+  .hero-glow-green {
+    position: absolute;
+    bottom: 28%; left: 42%;
+    width: 260px; height: 120px;
+    background: radial-gradient(ellipse, rgba(58,104,53,0.22) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: pulseGreen 11s ease-in-out infinite alternate;
+  }
+
+  @keyframes pulseAmber {
+    from { opacity: 0.5; transform: translateX(-50%) scale(1); }
+    to   { opacity: 1;   transform: translateX(-50%) scale(1.14); }
+  }
+  @keyframes pulseGreen {
+    from { opacity: 0.4; transform: scale(1) rotate(-6deg); }
+    to   { opacity: 0.9; transform: scale(1.22) rotate(6deg); }
+  }
+
+  .hero-kanji-bg {
+    position: absolute;
+    font-family: 'Noto Serif JP', serif;
+    font-size: min(52vw, 460px);
+    font-weight: 200;
+    color: rgba(168,90,32,0.055);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    user-select: none;
+    pointer-events: none;
+    line-height: 1;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 720px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .badge-disc {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid rgba(200,64,48,0.55);
+    color: #e06050;
+    font-size: 0.62rem;
+    letter-spacing: 0.38em;
+    text-transform: uppercase;
+    padding: 0.4rem 1.1rem;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+    margin-bottom: 2.2rem;
+  }
+
+  .badge-disc::before { content: '⊘'; font-size: 0.75rem; opacity: 0.8; }
+
+  .hero-eyebrow {
+    font-size: 0.64rem;
+    font-weight: 500;
+    letter-spacing: 0.38em;
+    text-transform: uppercase;
+    color: var(--brown-gold);
+    margin-bottom: 2rem;
+  }
+
+  .hero-kanji-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(4rem, 13vw, 7.5rem);
+    font-weight: 200;
+    color: #f6f0e4;
+    letter-spacing: 0.18em;
+    line-height: 1.05;
+    margin-bottom: 0.6rem;
+  }
+
+  .hero-title-en {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1rem, 2.8vw, 1.45rem);
+    font-style: italic;
+    font-weight: 300;
+    color: rgba(224,168,96,0.85);
+    letter-spacing: 0.22em;
+    margin-bottom: 2.8rem;
+  }
+
+  .hero-rule {
+    width: 48px; height: 1px;
+    background: var(--brown-gold);
+    opacity: 0.5;
+    margin-bottom: 2.2rem;
+  }
+
+  .hero-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.1rem, 2.6vw, 1.5rem);
+    font-style: italic;
+    font-weight: 300;
+    color: rgba(246,240,228,0.68);
+    line-height: 1.65;
+    max-width: 520px;
+    margin-bottom: 3.2rem;
+  }
+
+  .hero-meta {
+    display: flex;
+    gap: 2.8rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .meta-item .meta-label {
+    display: block;
+    font-size: 0.58rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--brown-gold);
+    margin-bottom: 0.28rem;
+    font-weight: 500;
+  }
+
+  .meta-item .meta-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.98rem;
+    font-style: italic;
+    color: rgba(246,240,228,0.8);
+  }
+
+  /* LAYOUT */
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .s {
+    padding: 5.5rem 0 4rem;
+    border-bottom: 1px solid var(--paper-mid);
+  }
+
+  .s-label {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    font-size: 0.62rem;
+    font-weight: 500;
+    letter-spacing: 0.42em;
+    text-transform: uppercase;
+    color: var(--brown-gold);
+    margin-bottom: 1.6rem;
+  }
+
+  .s-label::before {
+    content: '';
+    width: 24px; height: 1px;
+    background: var(--brown-gold);
+    flex-shrink: 0;
+  }
+
+  .s-heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.9rem, 4.5vw, 2.8rem);
+    font-weight: 500;
+    color: var(--brown-mid);
+    line-height: 1.15;
+    margin-bottom: 0.4rem;
+  }
+
+  .s-heading-jp {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 0.82rem;
+    font-weight: 300;
+    letter-spacing: 0.18em;
+    color: var(--text-muted);
+    margin-bottom: 2.8rem;
+  }
+
+  .p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.12rem;
+    line-height: 1.92;
+    color: var(--text-body);
+    margin-bottom: 1.7rem;
+  }
+
+  .p:last-child { margin-bottom: 0; }
+
+  .p--dropcap::first-letter {
+    font-size: 5.2rem;
+    font-weight: 600;
+    float: left;
+    line-height: 0.78;
+    margin: 0.08rem 0.14rem 0 0;
+    color: var(--brown-ink);
+  }
+
+  .pq {
+    border-left: 3px solid var(--brown-amber);
+    padding: 1.4rem 2rem 1.4rem 2.4rem;
+    margin: 3rem 0;
+    background: rgba(90,46,16,0.04);
+  }
+
+  .pq p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.42rem;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--brown-mid);
+  }
+
+  .pq cite {
+    display: block;
+    margin-top: 0.7rem;
+    font-size: 0.66rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    font-style: normal;
+  }
+
+  /* HAIKU */
+  .haiku {
+    margin: 2.8rem 0;
+    padding: 2.2rem 2.5rem;
+    border-top: 1px solid var(--paper-dark);
+    border-bottom: 1px solid var(--paper-dark);
+    text-align: center;
+  }
+
+  .haiku-jp {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1.1rem;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+    color: var(--text-body);
+    display: block;
+    margin-bottom: 0.8rem;
+  }
+
+  .haiku-romaji {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.95rem;
+    font-style: italic;
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: 0.8rem;
+  }
+
+  .haiku-es {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: var(--brown-mid);
+    display: block;
+    line-height: 1.6;
+  }
+
+  /* KIYOMI BLOCK */
+  .kiyomi-block {
+    background: var(--brown-ink);
+    padding: 3rem;
+    margin: 3.5rem 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .kiyomi-block::before {
+    content: '15';
+    position: absolute;
+    right: 2rem; top: -1rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 9rem;
+    font-weight: 600;
+    color: rgba(200,120,48,0.1);
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .kiyomi-eyebrow {
+    font-size: 0.6rem;
+    letter-spacing: 0.38em;
+    text-transform: uppercase;
+    color: var(--brown-gold);
+    font-weight: 500;
+    margin-bottom: 1rem;
+    display: block;
+  }
+
+  .kiyomi-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-style: italic;
+    font-weight: 400;
+    color: #f6f0e4;
+    margin-bottom: 1.4rem;
+    line-height: 1.2;
+  }
+
+  .kiyomi-body {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.08rem;
+    font-style: italic;
+    color: rgba(246,240,228,0.72);
+    line-height: 1.88;
+    position: relative;
+    margin-bottom: 1.2rem;
+  }
+
+  .kiyomi-stat {
+    display: inline-block;
+    border: 1px solid rgba(200,120,48,0.4);
+    color: var(--brown-gold);
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.9rem;
+    margin: 0 0.4rem 0 0;
+  }
+
+  /* COLOR CARDS */
+  .color-trio {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.4rem;
+    margin: 3rem 0;
+  }
+
+  .color-card {
+    padding: 1.8rem 1.4rem;
+    border: 1px solid var(--paper-dark);
+    text-align: center;
+  }
+
+  .color-swatch {
+    width: 60px; height: 60px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+  }
+
+  .color-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.98rem;
+    font-style: italic;
+    color: var(--brown-mid);
+    margin-bottom: 0.4rem;
+  }
+
+  .color-card p {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+  }
+
+  /* SHEEN DEMO */
+  .sheen-demo {
+    background: var(--brown-ink);
+    padding: 2.8rem 2.5rem;
+    margin: 2.8rem 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .sheen-demo::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg,
+      transparent 20%,
+      rgba(90,136,80,0.12) 42%,
+      rgba(168,90,32,0.09) 62%,
+      transparent 80%);
+    pointer-events: none;
+  }
+
+  .sheen-eyebrow {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 0.75rem;
+    font-weight: 300;
+    letter-spacing: 0.28em;
+    color: rgba(200,160,80,0.55);
+    display: block;
+    margin-bottom: 0.4rem;
+  }
+
+  .sheen-word {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 7vw, 4rem);
+    font-style: italic;
+    font-weight: 300;
+    color: #f6f0e4;
+    display: block;
+    line-height: 1;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .sheen-rule {
+    height: 1px;
+    background: linear-gradient(90deg,
+      transparent,
+      rgba(90,136,80,0.55),
+      rgba(200,160,64,0.45),
+      transparent);
+    margin-bottom: 0.9rem;
+  }
+
+  .sheen-caption {
+    font-size: 0.66rem;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    color: var(--brown-gold);
+    position: relative;
+    z-index: 1;
+  }
+
+  /* TABLA TÉCNICA */
+  .tech-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2.5rem 0;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .tech-table thead th {
+    font-size: 0.62rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--brown-gold);
+    text-align: left;
+    padding: 0.75rem 1.1rem;
+    border-bottom: 1px solid var(--brown-gold);
+    font-weight: 500;
+  }
+
+  .tech-table tbody td {
+    padding: 0.95rem 1.1rem;
+    border-bottom: 1px solid var(--paper-mid);
+    font-size: 0.88rem;
+    color: var(--text-body);
+    vertical-align: middle;
+  }
+
+  .tech-table tbody td:first-child {
+    font-weight: 500;
+    color: var(--text-primary);
+    width: 36%;
+  }
+
+  .tech-table tbody tr:last-child td { border-bottom: none; }
+
+  .badge {
+    display: inline-block;
+    padding: 0.18rem 0.72rem;
+    font-size: 0.66rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    font-weight: 500;
+  }
+
+  .b-no   { background: var(--paper-mid); color: var(--text-muted); }
+  .b-disc { background: rgba(122,26,20,0.1); color: var(--disc-red); border: 1px solid rgba(122,26,20,0.3); }
+  .b-green{ background: rgba(42,80,40,0.1); color: var(--green-ink); border: 1px solid rgba(42,80,40,0.3); }
+  .b-wet  { background: rgba(42,80,40,0.08); color: var(--green-mid); }
+  .b-med  { background: rgba(160,90,32,0.1); color: var(--brown-warm); }
+
+  /* NIB GRID */
+  .nib-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--paper-dark);
+    border: 1px solid var(--paper-dark);
+    margin: 2.8rem 0;
+  }
+
+  .nib-cell {
+    background: var(--paper);
+    padding: 1.6rem 1.3rem;
+  }
+
+  .nib-cell--unverified { background: var(--paper-warm); }
+
+  .nib-tag {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--brown-mid);
+    border-bottom: 2px solid var(--brown-amber);
+    padding-bottom: 0.3rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .nib-cell--unverified .nib-tag {
+    color: var(--text-muted);
+    border-bottom-color: var(--paper-dark);
+  }
+
+  .nib-cell p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    line-height: 1.72;
+    color: var(--text-body);
+  }
+
+  .nib-note {
+    display: block;
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-top: 0.6rem;
+    line-height: 1.5;
+  }
+
+  /* PAPER GRID */
+  .paper-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--paper-dark);
+    border: 1px solid var(--paper-dark);
+    margin: 2.5rem 0;
+  }
+
+  .paper-cell {
+    background: var(--paper);
+    padding: 1.5rem 1.2rem;
+  }
+
+  .paper-cell h5 {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--brown-mid);
+    border-bottom: 1px solid var(--paper-dark);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .rating-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.38rem;
+  }
+
+  .r-label { font-size: 0.73rem; color: var(--text-muted); }
+  .dots { display: flex; gap: 3px; }
+
+  .dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--paper-dark);
+  }
+
+  .dot.b { background: var(--brown-warm); }
+  .dot.g { background: var(--green-mid); }
+
+  /* TIMELINE */
+  .timeline {
+    position: relative;
+    padding-left: 2.4rem;
+    margin: 3rem 0;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0.48rem; top: 0.4rem; bottom: 0;
+    width: 1px;
+    background: var(--paper-dark);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 2.4rem;
+  }
+
+  .tl-item::before {
+    content: '';
+    position: absolute;
+    left: -1.95rem; top: 0.38rem;
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--paper-dark);
+    border: 2px solid var(--paper);
+  }
+
+  .tl-item.active::before { background: var(--brown-warm); }
+  .tl-item.disc::before   { background: var(--disc-red); }
+
+  .tl-date {
+    font-size: 0.62rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--brown-gold);
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+  }
+
+  .tl-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.08rem;
+    font-style: italic;
+    color: var(--brown-mid);
+    margin-bottom: 0.3rem;
+  }
+
+  .tl-body {
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    line-height: 1.62;
+  }
+
+  /* MEMORIA BOX */
+  .memoria-box {
+    background: var(--brown-ink);
+    padding: 3rem;
+    margin: 3.5rem 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .memoria-box::before {
+    content: '廃番';
+    position: absolute;
+    right: 1.5rem; top: -0.5rem;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 7rem;
+    font-weight: 200;
+    color: rgba(200,64,48,0.1);
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .memoria-box h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--brown-gold);
+    margin-bottom: 1.4rem;
+    position: relative;
+  }
+
+  .memoria-box p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.06rem;
+    font-style: italic;
+    color: rgba(246,240,228,0.7);
+    line-height: 1.9;
+    margin-bottom: 1.2rem;
+    position: relative;
+  }
+
+  .memoria-box p:last-child { margin-bottom: 0; }
+
+  /* INK COMPARE */
+  .ink-compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.8rem;
+    margin: 3rem 0;
+  }
+
+  .ic-card {
+    padding: 1.9rem;
+    background: var(--paper-warm);
+    border-top: 3px solid var(--paper-dark);
+  }
+
+  .ic-card.highlight {
+    background: var(--brown-ink);
+    border-top-color: var(--brown-gold);
+  }
+
+  .ic-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-style: italic;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+  }
+
+  .ic-card.highlight h4 { color: #f6f0e4; }
+
+  .ic-brand {
+    font-size: 0.62rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .ic-card.highlight .ic-brand { color: rgba(246,240,228,0.45); }
+
+  .ic-card ul {
+    list-style: none;
+    font-size: 0.84rem;
+    line-height: 2;
+    color: var(--text-body);
+  }
+
+  .ic-card.highlight ul { color: rgba(246,240,228,0.8); }
+  .ic-card ul li::before { content: '– '; opacity: 0.45; }
+
+  /* PRO / CON */
+  .procon {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.8rem;
+    margin: 3rem 0;
+  }
+
+  .pc-card {
+    padding: 1.9rem;
+    border: 1px solid var(--paper-dark);
+  }
+
+  .pc-card h4 {
+    font-size: 0.62rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    margin-bottom: 1.4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+  }
+
+  .pc-card h4::before {
+    content: '';
+    width: 11px; height: 11px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .pc-card.pros h4 { color: var(--brown-mid); }
+  .pc-card.pros h4::before { background: var(--brown-mid); }
+  .pc-card.cons h4 { color: var(--disc-red); }
+  .pc-card.cons h4::before { background: var(--disc-red); }
+
+  .pc-card ul {
+    list-style: none;
+    font-size: 0.88rem;
+    line-height: 2;
+    color: var(--text-body);
+  }
+
+  .pc-card ul li::before { content: '→ '; opacity: 0.38; }
+
+  /* VEREDICTO */
+  .verdict {
+    background: var(--brown-deep);
+    padding: 6rem 0;
+  }
+
+  .verdict-inner {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4.5rem;
+    align-items: center;
+  }
+
+  .verdict-left h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 300;
+    font-style: italic;
+    color: #f6f0e4;
+    line-height: 1.2;
+    margin-bottom: 1.6rem;
+  }
+
+  .verdict-left p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    font-style: italic;
+    color: rgba(246,240,228,0.6);
+    line-height: 1.9;
+  }
+
+  .verdict-scores {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+  }
+
+  .vs-row {
+    display: flex;
+    align-items: baseline;
+    gap: 0.7rem;
+  }
+
+  .vs-label {
+    font-size: 0.62rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--brown-gold);
+    width: 145px;
+    flex-shrink: 0;
+  }
+
+  .vs-bar {
+    flex: 1;
+    height: 1.5px;
+    background: rgba(246,240,228,0.1);
+  }
+
+  .vs-fill { height: 100%; background: var(--brown-gold); }
+
+  .vs-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.88rem;
+    color: rgba(246,240,228,0.55);
+    width: 28px;
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  .vs-row--global .vs-label { color: #f6f0e4; }
+  .vs-row--global .vs-fill  { background: #f6f0e4; }
+  .vs-row--global .vs-num   { color: #f6f0e4; font-size: 1rem; }
+
+  /* FUENTES */
+  .sources-section {
+    padding: 4rem 0 5rem;
+    border-top: 1px solid var(--paper-dark);
+  }
+
+  .sources-section > h3 {
+    font-size: 0.62rem;
+    font-weight: 500;
+    letter-spacing: 0.42em;
+    text-transform: uppercase;
+    color: var(--brown-gold);
+    margin-bottom: 2.5rem;
+  }
+
+  .src-group { margin-bottom: 2rem; }
+
+  .src-group h4 {
+    font-size: 0.62rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-bottom: 0.7rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--paper-mid);
+  }
+
+  .src-group ul { list-style: none; }
+
+  .src-group ul li {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.9;
+    padding-left: 1rem;
+  }
+
+  .src-group ul li::before { content: '– '; opacity: 0.5; margin-left: -1rem; }
+
+  .src-group a {
+    color: var(--brown-amber);
+    text-decoration: none;
+    font-style: italic;
+  }
+
+  .src-group a:hover { text-decoration: underline; }
+
+  /* FOOTER */
+  .article-footer {
+    padding: 3rem 0 5rem;
+    text-align: center;
+  }
+
+  .footer-kanji {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 2.2rem;
+    font-weight: 200;
+    color: var(--brown-mid);
+    opacity: 0.2;
+    letter-spacing: 0.3em;
+    margin-bottom: 1rem;
+  }
+
+  .footer-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.84rem;
+    font-style: italic;
+    color: var(--text-muted);
+    letter-spacing: 0.1em;
+    line-height: 1.9;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 640px) {
+    .color-trio, .nib-grid, .paper-grid,
+    .ink-compare, .procon, .verdict-inner {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-ground"></div>
+  <div class="hero-glow-amber"></div>
+  <div class="hero-glow-green"></div>
+  <div class="hero-kanji-bg">土</div>
+  <div class="hero-content">
+    <div class="badge-disc">Descatalogada · 2022</div>
+    <p class="hero-eyebrow">Pilot Iroshizuku · 色彩雫 · Reseña completa</p>
+    <h1 class="hero-kanji-title">土筆</h1>
+    <p class="hero-title-en">Tsukushi · El pincel de tierra</p>
+    <div class="hero-rule"></div>
+    <p class="hero-subtitle">Un marrón cálido con alma de primavera japonesa. La historia de una tinta que Pilot se atrevió a eliminar y que la comunidad nunca ha terminado de perdonar.</p>
+    <div class="hero-meta">
+      <div class="meta-item">
+        <span class="meta-label">Marca</span>
+        <span class="meta-value">Pilot Corporation · Japón</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Línea</span>
+        <span class="meta-value">Iroshizuku · 色彩雫</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Estado</span>
+        <span class="meta-value">Descatalogada · 2022</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Volumen original</span>
+        <span class="meta-value">50 ml · 15 ml</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <!-- INTRO -->
+  <section class="s">
+    <span class="s-label">Introducción</span>
+    <p class="p p--dropcap">En diciembre de 2007, Pilot lanzó al mercado una línea de tintas que tardó cinco años en desarrollar. La llamaron Iroshizuku —combinación de <em>iro</em> (色, color) y <em>shizuku</em> (雫, gota)— y detrás de ella había una mujer que había pasado una década y media escuchando a clientes en una papelería. Kiyomi Hasegawa sabía exactamente lo que la gente quería: más colores. Lo que no podía saber era que uno de esos colores, quince años después de su lanzamiento, se convertiría en la tinta que la comunidad de pluma estilográfica menos perdonaría perder.</p>
+    <p class="p">La <em>Tsukushi</em> —土筆, el pincel de tierra— fue descatalogada en 2022. Tres años después, sigue apareciendo en foros, grupos y reseñas con esa mezcla característica de admiración y duelo que solo generan las cosas verdaderamente irreemplazables.</p>
+    <div class="pq">
+      <p>"Mi marrón favorito, rico y muy atractivo sobre el papel. Inexplicablemente descatalogado. Aún no lo he superado."</p>
+      <cite>— Pen Chalet</cite>
+    </div>
+  </section>
+
+  <!-- LA PLANTA -->
+  <section class="s">
+    <span class="s-label">La planta que inspira</span>
+    <h2 class="s-heading">El pincel de tierra que anuncia la primavera</h2>
+    <p class="s-heading-jp">春を告げる土筆</p>
+    <p class="p">Todo comienza en marzo. En los márgenes de los arrozales, a las orillas de los ríos, en los bordes de los caminos rurales de todo Japón, emergen de repente unos tallos delgados y erectos que los japoneses llevan más de ocho siglos reconociendo como la primera señal de que el invierno ha terminado. No son los ciruelos en flor, ni el primer canto del <em>uguisu</em>, ni el cerezo: son los <em>tsukushi</em>, los brotes fértiles de la cola de caballo (<em>Equisetum arvense</em>), que aparecen en la tierra marrón antes que cualquier otra promesa de primavera.</p>
+    <p class="p">El nombre tiene una precisión poética que pocas lenguas logran en dos caracteres: 土 es tierra, suelo; 筆 es pincel, brocha. Los japoneses de la antigüedad vieron en esos tallos rectos, de entre cinco y quince centímetros, coronados por una cabeza abultada llena de esporas, la forma exacta de un pincel de caligrafía clavado verticalmente en el suelo. Una metáfora que une, en dos trazos de tinta, la escritura, la naturaleza y el paso del tiempo.</p>
+    <p class="p">El <em>tsukushi</em> es un <em>kigo</em> —palabra estacional— para mediados de la primavera en la tradición del haiku. El primer poema japonés que lo menciona aparece en el <em>Fukisho</em>, antología de 1225. Desde entonces, generaciones de poetas lo han invocado como emblema de lo efímero y lo inesperado: en el lenguaje de las flores japonés, el <em>tsukushi</em> significa sorpresa, ambición, algo que aparece sin aviso.</p>
+    <div class="haiku">
+      <span class="haiku-jp">家を出て土筆摘むのも何年目</span>
+      <span class="haiku-romaji">ie o dete tsukushi tsumu no mo nannenme</span>
+      <span class="haiku-es">"¿Cuántos años han pasado<br>recogiendo tsukushi<br>al salir de casa…"</span>
+    </div>
+    <p class="p">No es una nostalgia vaga: es una nostalgia de precisión quirúrgica. El <em>tsukushi</em> no evoca "el pasado" sino el pasado en su forma más concreta: la infancia en el campo, la tarde de marzo en que uno se inclinó sobre la orilla de un arroyo. Como alimento, es una delicatessen primaveral —un <em>sansai</em>, vegetal silvestre de montaña, nunca cultivado— que se prepara como <em>tsukudani</em> (salteado con salsa de soja, <em>mirin</em> y azúcar) o como tempura, y que aparece en la mesa japonesa solo en las primeras semanas de primavera, puntual y breve como la propia estación.</p>
+    <p class="p">Hay también un dato botánico que da a la planta una dimensión geológica inesperada: la familia <em>Equisetaceae</em> data del período Carbonífero, hace entre 299 y 359 millones de años. En aquella era, estas plantas dominaban los bosques de la Tierra y llegaban a medir treinta metros de altura. El <em>tsukushi</em> que emerge cada marzo en los arrozales de Japón es el heredero directo de aquellos colosos prehistóricos. Escribir con la tinta que lleva su nombre es, en cierta medida, escribir con la memoria profunda del planeta.</p>
+  </section>
+
+  <!-- LA MARCA Y KIYOMI -->
+  <section class="s">
+    <span class="s-label">La marca y su filosofía</span>
+    <h2 class="s-heading">Pilot y la mujer que escuchó durante quince años</h2>
+    <p class="s-heading-jp">パイロットと色彩雫の哲学</p>
+    <p class="p">Pilot Corporation —fundada el 27 de enero de 1918 en Tokio bajo el nombre de Namiki Manufacturing Company por Ryōsuke Namiki y Masao Wada, dos ingenieros de marina que se habían conocido a bordo del buque mercante <em>Ariake Maru</em>— llegó a las tintas de lujo por un camino poco habitual: escuchando durante años a quienes escribían con sus plumas.</p>
+    <div class="kiyomi-block">
+      <span class="kiyomi-eyebrow">La persona detrás de la línea</span>
+      <div class="kiyomi-name">Kiyomi Hasegawa</div>
+      <p class="kiyomi-body">Quince años detrás de un mostrador de papelería, escuchando a clientes que compraban plumas y preguntaban, casi siempre, lo mismo: ¿no hay más colores? Cuando Hasegawa se incorporó al departamento de planificación de producto de Pilot, llevaba consigo esa demanda acumulada y una inspiración muy concreta: un viaje a Kioto cuyas tonalidades —los jardines de musgo, los arces en otoño, los ciruelos en flor, los arrozales en primavera— le habían mostrado que la naturaleza japonesa era, en sí misma, una paleta de tintas perfecta e inexplorada.</p>
+      <span class="kiyomi-stat">15 años en tienda</span>
+      <span class="kiyomi-stat">5 años de desarrollo</span>
+      <span class="kiyomi-stat">Diciembre 2007</span>
+    </div>
+    <p class="p">Traducir esa visión en frascos de vidrio tardó cinco años: reuniones entre planificadores e ingenieros de tinta, muestras de naturaleza real comparadas bajo distintas condiciones de luz, hasta llegar a un acuerdo colectivo sobre cada color. El resultado, lanzado en diciembre de 2007, fue la línea Iroshizuku: tintas inspiradas en los paisajes, las plantas y los fenómenos naturales de Japón, cada una nombrada con ese vocabulario poético japonés que no distingue entre las estaciones y el lenguaje.</p>
+    <p class="p">La <em>Tsukushi</em> fue uno de esos colores fundacionales. El frasco que la contenía es parte indisociable de la experiencia: vidrio soplado de calidad, una cavidad en el fondo que concentra el último mililitro para facilitar el llenado, tapón facetado de gran tamaño. Un diseño que muchos aficionados consideran, sin matices, el mejor frasco de tinta del mercado.</p>
+    <div class="timeline">
+      <div class="tl-item active">
+        <div class="tl-date">Diciembre 2007</div>
+        <div class="tl-title">Lanzamiento de la línea Iroshizuku</div>
+        <div class="tl-body">Kiyomi Hasegawa lanza los primeros colores tras cinco años de desarrollo. La Tsukushi forma parte de la colección fundacional.</div>
+      </div>
+      <div class="tl-item active">
+        <div class="tl-date">2007 – 2022</div>
+        <div class="tl-title">Quince años en el catálogo</div>
+        <div class="tl-body">La Tsukushi se consolida como uno de los marrones de referencia. Disponible en 50 ml y 15 ml.</div>
+      </div>
+      <div class="tl-item disc">
+        <div class="tl-date">2022 · 廃番</div>
+        <div class="tl-title">Descatalogación</div>
+        <div class="tl-body">Pilot retira Tsukushi, Tsuyu-kusa e Ina-ho. Entran Sui-gyoku, Hana-ikada y Hotaru-bi. La comunidad reacciona con incredulidad ante la desaparición de la Tsukushi.</div>
+      </div>
+      <div class="tl-item disc">
+        <div class="tl-date">2022 – hoy</div>
+        <div class="tl-title">Mercado secundario</div>
+        <div class="tl-body">Las botellas circulan en eBay, Etsy y grupos especializados a precios que duplican o triplican el original. Tinta de culto.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANÁLISIS CROMÁTICO -->
+  <section class="s">
+    <span class="s-label">Análisis del color</span>
+    <h2 class="s-heading">Marrón que sueña en verde. Una anatomía cromática.</h2>
+    <p class="s-heading-jp">色の解剖学</p>
+    <p class="p">A primera vista, la <em>Tsukushi</em> parece simplemente un marrón cálido de intensidad media. Esa apariencia inicial no es casual: es toda la estrategia de la tinta. Pasar desapercibida en la primera mirada para revelar su complejidad en la segunda.</p>
+    <div class="sheen-demo">
+      <span class="sheen-eyebrow">色彩雫 · 土筆 · Iroshizuku Tsukushi</span>
+      <span class="sheen-word">Tsukushi</span>
+      <div class="sheen-rule"></div>
+      <span class="sheen-caption">Marrón rojizo cálido · Shading rojizo · Sheen verde con matices dorados</span>
+    </div>
+    <p class="p">El tono base es un marrón terroso, cálido, con subtonos rojizos que afloran en función de la humedad del trazo y del papel. En trazos finos, la tinta cae oscura y densa, casi negra en algunas superficies. A medida que el trazo se hace más húmedo y amplio, los rojos emergen con intensidad y la tinta adquiere una calidez lacada —madera de caoba, cuero envejecido— que varios reseñadores han descrito como "casi borgoña cuando está muy húmeda".</p>
+    <div class="color-trio">
+      <div class="color-card">
+        <div class="color-swatch" style="background: radial-gradient(circle at 40% 35%, #6b3518, #3d1f0a);"></div>
+        <h4>Tono base</h4>
+        <p>Marrón terroso cálido, denso. En plumines finos: sobrio y profesional.</p>
+      </div>
+      <div class="color-card">
+        <div class="color-swatch" style="background: radial-gradient(circle at 40% 35%, #902820, #5c1a10);"></div>
+        <h4>Subtono rojizo</h4>
+        <p>Aflora con plumines húmedos y amplios. El carácter distintivo frente a otros marrones.</p>
+      </div>
+      <div class="color-card">
+        <div class="color-swatch" style="background: radial-gradient(circle at 40% 35%, #7a9840, #3a6028);"></div>
+        <h4>Sheen verde-dorado</h4>
+        <p>Verde con matices dorados, no esmeralda puro. Solo en papel de calidad con luz rasante.</p>
+      </div>
+    </div>
+    <p class="p">La cromatografía revela la arquitectura de fondo: una base grisácea complementada con colorantes púrpura y naranja. Esa combinación explica los múltiples comportamientos de la tinta: el gris aporta densidad y oscuridad, el naranja el calor, el púrpura el matiz rojizo. Explica también la resistencia al agua: la base grisácea se adhiere al papel con notable tenacidad —tras treinta segundos bajo el grifo, el texto sigue siendo legible—, mientras los colorantes de color se difuminan.</p>
+    <p class="p">El comportamiento más sorprendente de la <em>Tsukushi</em> ocurre en grandes acumulaciones: la tinta deja de parecer marrón por completo. Una gota sobre Tomoe River vira a morado-púrpura con sheen verde, como si la naturaleza cromática real de la fórmula emergiera cuando hay suficiente volumen. Uno de esos comportamientos de las tintas de colorante complejo que convierten cada sesión de escritura en algo más cercano a una investigación que a un acto mecánico.</p>
+  </section>
+
+  <!-- FICHA TÉCNICA -->
+  <section class="s">
+    <span class="s-label">Especificaciones técnicas</span>
+    <h2 class="s-heading">Ficha técnica y propiedades</h2>
+    <p class="s-heading-jp">技術仕様</p>
+    <table class="tech-table">
+      <thead>
+        <tr><th>Propiedad</th><th>Valor / Descripción</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Nombre oficial</td><td>Pilot Iroshizuku Tsukushi · 土筆 · "Pincel de tierra"</td></tr>
+        <tr><td>Estado</td><td><span class="badge b-disc">Descatalogada · 2022</span></td></tr>
+        <tr><td>Tipo de tinta</td><td>Dye ink · base acuosa · colorante sintético</td></tr>
+        <tr><td>Volumen original</td><td>50 ml (frasco grande) · 15 ml (frasco mini)</td></tr>
+        <tr><td>Color percibido</td><td>Marrón terroso cálido con subtonos rojizos</td></tr>
+        <tr><td>Sheen</td><td><span class="badge b-green">Verde con matices dorados</span> · intensidad media</td></tr>
+        <tr><td>Shading</td><td><span class="badge b-med">Medio-alto</span> · muy expresivo con plumines anchos</td></tr>
+        <tr><td>Shimmer</td><td><span class="badge b-no">No</span></td></tr>
+        <tr><td>Resistencia al agua</td><td><span class="badge b-med">Media</span> · base grisácea resistente · colorantes rojizos se difuminan</td></tr>
+        <tr><td>Iron gall</td><td><span class="badge b-no">No</span></td></tr>
+        <tr><td>Flujo</td><td><span class="badge b-wet">Medio-húmedo</span> · estándar Iroshizuku</td></tr>
+        <tr><td>Tiempo de secado</td><td>~5 seg. (EF/F, papel estándar) · hasta ~60 seg. (Stub/Broad, Tomoe River)</td></tr>
+        <tr><td>Limpieza</td><td>Muy sencilla · sin residuos · compatible con toda pluma</td></tr>
+        <tr><td>Frasco</td><td>Vidrio soplado · cavidad de fondo · tapón facetado</td></tr>
+        <tr><td>Fabricante</td><td>Pilot Corporation · Tokio, Japón</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- COMPORTAMIENTO POR PLUMÍN -->
+  <section class="s">
+    <span class="s-label">Comportamiento por plumín</span>
+    <h2 class="s-heading">La tinta cambia de carácter según quién la escribe</h2>
+    <p class="s-heading-jp">ペン先の相性</p>
+    <p class="p">Entender cómo se comporta la <em>Tsukushi</em> con distintos plumines es entender la tinta entera. No hay un solo registro: hay seis.</p>
+    <div class="nib-grid">
+      <div class="nib-cell">
+        <span class="nib-tag">EF · Extra Fino</span>
+        <p>Cae fina y oscura, casi negra sobre algunas superficies. Shading mínimo, sheen prácticamente invisible. El registro más sobrio: un marrón denso y legible, perfectamente válido para correspondencia formal. La base grisácea mantiene algo de legibilidad incluso ante la humedad.</p>
+      </div>
+      <div class="nib-cell">
+        <span class="nib-tag">F · Fino</span>
+        <p>El marrón se insinúa con más claridad. Los subtonos rojizos empiezan a aparecer en los trazos más cargados. Tiempo de secado rápido, comportamiento impecable en papel estándar. El plumín del uso cotidiano sin comprometer el carácter de la tinta.</p>
+      </div>
+      <div class="nib-cell">
+        <span class="nib-tag">M · Medio</span>
+        <p>El marrón se revela plenamente. Subtonos rojizos presentes, shading visible en los contrastes entre ascendentes y descendentes. La escritura gana expresividad sin perder adecuación al contexto formal. El equilibrio entre cotidiano y expresivo.</p>
+      </div>
+      <div class="nib-cell">
+        <span class="nib-tag">Stub</span>
+        <p>Shading rico y bien definido, los rojos emergen con intensidad. En papel premium el sheen verde-dorado aparece en los bordes del trazo. Combinación muy referenciada en la comunidad: Pelikan M805 con plumín stub sobre Tomoe River.</p>
+      </div>
+      <div class="nib-cell">
+        <span class="nib-tag">Broad · Ancho</span>
+        <p>Máxima expresividad cromática. El halo verde-dorado visible con claridad sobre papel satinado. Shading pronunciado, rojos intensos. En acumulaciones puede aparecer el comportamiento morado-púrpura de la fórmula.</p>
+      </div>
+      <div class="nib-cell nib-cell--unverified">
+        <span class="nib-tag">Flex</span>
+        <p>La variación de línea acentúa el shading y los contrastes en los hairlines. Con flujos muy generosos puede aparecer pooling pronunciado en las zonas de máxima apertura, intensificando el tono rojizo.</p>
+        <span class="nib-note">⚑ Sin fuentes específicas verificadas para este plumín con esta tinta. Basado en comportamiento general de dye inks húmedas.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPORTAMIENTO POR PAPEL -->
+  <section class="s">
+    <span class="s-label">Comportamiento sobre el papel</span>
+    <h2 class="s-heading">Dónde brilla y dónde se domestica</h2>
+    <p class="s-heading-jp">紙との相性</p>
+    <p class="p">La <em>Tsukushi</em> es una tinta bien comportada en papel de calidad media-alta y algo exigente en papel ordinario. El feathering puede aparecer en papel estándar con plumines húmedos; en Rhodia, Clairefontaine y Tomoe River el comportamiento es excelente.</p>
+    <div class="paper-grid">
+      <div class="paper-cell">
+        <h5>Tomoe River</h5>
+        <div class="rating-row"><span class="r-label">Sheen verde</span><div class="dots"><div class="dot g"></div><div class="dot g"></div><div class="dot g"></div><div class="dot g"></div><div class="dot g"></div></div></div>
+        <div class="rating-row"><span class="r-label">Saturación</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div></div></div>
+        <div class="rating-row"><span class="r-label">Feathering</span><div class="dots"><div class="dot b"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Secado</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div><div class="dot"></div></div></div>
+      </div>
+      <div class="paper-cell">
+        <h5>Rhodia</h5>
+        <div class="rating-row"><span class="r-label">Sheen verde</span><div class="dots"><div class="dot g"></div><div class="dot g"></div><div class="dot g"></div><div class="dot g"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Saturación</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Feathering</span><div class="dots"><div class="dot b"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Secado</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+      </div>
+      <div class="paper-cell">
+        <h5>Leuchtturm 1917</h5>
+        <div class="rating-row"><span class="r-label">Sheen verde</span><div class="dots"><div class="dot g"></div><div class="dot g"></div><div class="dot g"></div><div class="dot"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Saturación</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div><div class="dot"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Feathering</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Secado</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+      </div>
+      <div class="paper-cell">
+        <h5>Papel copia 80 g</h5>
+        <div class="rating-row"><span class="r-label">Sheen verde</span><div class="dots"><div class="dot g"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Saturación</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div><div class="dot"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Feathering</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div><div class="dot"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Secado</span><div class="dots"><div class="dot b"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+      </div>
+      <div class="paper-cell">
+        <h5>Clairefontaine</h5>
+        <div class="rating-row"><span class="r-label">Sheen verde</span><div class="dots"><div class="dot g"></div><div class="dot g"></div><div class="dot g"></div><div class="dot g"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Saturación</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div></div></div>
+        <div class="rating-row"><span class="r-label">Feathering</span><div class="dots"><div class="dot b"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Secado</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+      </div>
+      <div class="paper-cell">
+        <h5>TWSBI / Col-o-Ring</h5>
+        <div class="rating-row"><span class="r-label">Sheen verde</span><div class="dots"><div class="dot g"></div><div class="dot g"></div><div class="dot g"></div><div class="dot"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Saturación</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot b"></div><div class="dot"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Feathering</span><div class="dots"><div class="dot b"></div><div class="dot b"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+        <div class="rating-row"><span class="r-label">Secado</span><div class="dots"><div class="dot b"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+      </div>
+    </div>
+    <p class="p">El Tomoe River es donde la <em>Tsukushi</em> da absolutamente lo mejor de sí. La baja absorción de este papel hace que la tinta permanezca en superficie el tiempo suficiente para desarrollar el sheen verde-dorado en todo su esplendor. En acumulaciones grandes el fenómeno de conversión a púrpura-verde es especialmente intenso. El tiempo de secado es lento: hay que tenerlo en cuenta si se escribe rápido.</p>
+  </section>
+
+  <!-- COMPARATIVA -->
+  <section class="s">
+    <span class="s-label">Contexto en el mercado</span>
+    <h2 class="s-heading">Tsukushi frente a otros marrones de referencia</h2>
+    <p class="s-heading-jp">他のブラウンインクとの比較</p>
+    <p class="p">El mercado de tintas marrones para pluma estilográfica es más rico y variado de lo que muchos aficionados imaginan. La <em>Tsukushi</em> ocupa en él un lugar muy específico: el marrón cálido-rojizo con sheen verde-dorado, la combinación cromática más singular del género.</p>
+    <div class="ink-compare">
+      <div class="ic-card highlight">
+        <h4>Iroshizuku Tsukushi</h4>
+        <span class="ic-brand">Pilot · Japón · Descatalogada 2022</span>
+        <ul>
+          <li>Marrón cálido con subtonos rojizos</li>
+          <li>Sheen verde con matices dorados</li>
+          <li>Shading medio-alto muy expresivo</li>
+          <li>Flujo medio-húmedo · suave en toda pluma</li>
+          <li>Resistencia al agua sorprendente</li>
+          <li>Solo disponible de segunda mano</li>
+          <li>Frasco icónico Iroshizuku</li>
+        </ul>
+      </div>
+      <div class="ic-card">
+        <h4>Iroshizuku Yamaguri</h4>
+        <span class="ic-brand">Pilot · Japón · En catálogo</span>
+        <ul>
+          <li>Marrón oscuro, más austero</li>
+          <li>Sheen dorado-cobre</li>
+          <li>Flujo húmedo Iroshizuku</li>
+          <li>Frasco icónico disponible</li>
+          <li>Menos cálido que Tsukushi</li>
+          <li>El sustituto no oficial</li>
+          <li>Fácil de encontrar</li>
+        </ul>
+      </div>
+      <div class="ic-card">
+        <h4>Diamine Espresso</h4>
+        <span class="ic-brand">Diamine · Reino Unido</span>
+        <ul>
+          <li>Marrón oscuro y rico</li>
+          <li>Sin sheen notable</li>
+          <li>Flujo generoso</li>
+          <li>Precio muy accesible</li>
+          <li>Algo más frío que Tsukushi</li>
+          <li>Sin la profundidad cromática</li>
+          <li>Fácil de encontrar</li>
+        </ul>
+      </div>
+      <div class="ic-card">
+        <h4>J. Herbin Caroube de Chypre</h4>
+        <span class="ic-brand">J. Herbin · Francia</span>
+        <ul>
+          <li>Rango de color similar</li>
+          <li>Shimmer dorado (partículas)</li>
+          <li>Flujo más seco</li>
+          <li>Resistente al agua</li>
+          <li>Tono más cálido, menos rojizo</li>
+          <li>Disponible actualmente</li>
+          <li>Partículas vs sheen: estética diferente</li>
+        </ul>
+      </div>
+    </div>
+    <p class="p">El consenso en la comunidad es que ninguna tinta en el mercado actual replica exactamente la <em>Tsukushi</em>. El Iroshizuku Yamaguri es la alternativa más cercana dentro de la propia línea, pero con un sheen dorado-cobre en lugar del verde. El Diamine Espresso se acerca en tono pero carece de la riqueza cromática. La Herbin comparte el rango de color pero propone una estética completamente diferente. La <em>Tsukushi</em> era única.</p>
+  </section>
+
+  <!-- LA DESCATALOGACIÓN -->
+  <section class="s">
+    <span class="s-label">Tinta descatalogada</span>
+    <h2 class="s-heading">La paradoja del coleccionismo: cuando escasear es brillar</h2>
+    <p class="s-heading-jp">廃番の逆説</p>
+    <div class="memoria-box">
+      <h3>"Casi he superado la pérdida de la Tsukushi…"</h3>
+      <p>La ironía que recorre las reseñas sobre la <em>Tsukushi</em> es perfecta: uno de los revisores de Pen Chalet —un sitio que lleva años vendiendo toda la gama Iroshizuku— termina su reseña del sustituto con esta frase, incapaz de ocultar que el duelo sigue abierto. Es raro que una tinta genere este nivel de apego, y esa rareza dice mucho sobre lo que la <em>Tsukushi</em> tenía de especial.</p>
+      <p>Lo que sucede cuando Pilot descataloga una tinta muy querida es un proceso ya conocido: primero el shock, luego la acumulación de existencias, después el mercado secundario con precios inflados, y finalmente la canonización. La <em>Tsukushi</em> ha completado ese ciclo en tiempo récord.</p>
+    </div>
+    <p class="p">Lo que convierte a la <em>Tsukushi</em> en un caso singular es la doble naturaleza que la hacía única: servía igual para la oficina que para la contemplación. Discreta en el trazo fino, reveladora en el ancho, sorprendente cuando se deja en reposo sobre papel premium con la luz en ángulo. Una tinta para todos los días que seguía generando algo nuevo después de haberla usado durante años.</p>
+    <p class="p">Las botellas de segunda mano circulan en eBay, Etsy y grupos especializados a precios que oscilan entre el doble y el triple del original. Una botella de 50 ml en buen estado puede alcanzar los 50–70 euros. Antes de comprar conviene verificar el estado del tapón —que tiende a pegarse en los frascos Iroshizuku almacenados durante tiempo—, la ausencia de cristalización en el cuello, y la reputación del vendedor.</p>
+  </section>
+
+  <!-- BALANCE -->
+  <section class="s">
+    <span class="s-label">Balance</span>
+    <h2 class="s-heading">Puntos fuertes y puntos débiles</h2>
+    <p class="s-heading-jp">強みと弱点</p>
+    <div class="procon">
+      <div class="pc-card pros">
+        <h4>Puntos fuertes</h4>
+        <ul>
+          <li>Tono marrón-rojizo cálido de complejidad cromática genuina</li>
+          <li>Sheen verde con matices dorados: elegante, sin estridencia</li>
+          <li>Shading medio-alto muy expresivo con plumines anchos</li>
+          <li>Flujo medio-húmedo: suave en prácticamente cualquier pluma</li>
+          <li>Resistencia al agua sorprendente para ser dye ink</li>
+          <li>Limpieza sencilla, compatible con toda pluma</li>
+          <li>Frasco Iroshizuku de diseño icónico</li>
+          <li>Comportamiento cromático múltiple según condiciones</li>
+          <li>Perfectamente apta para oficina con plumines finos</li>
+          <li>Nombre y concepto cultural de profundidad genuina</li>
+        </ul>
+      </div>
+      <div class="pc-card cons">
+        <h4>Puntos débiles</h4>
+        <ul>
+          <li>Descatalogada: solo disponible de segunda mano</li>
+          <li>Precio actual muy inflado respecto al original</li>
+          <li>El sheen requiere papel de calidad y plumín húmedo</li>
+          <li>Tiempo de secado lento en papel premium con plumines anchos</li>
+          <li>Feathering con plumines húmedos en papel de baja calidad</li>
+          <li>Sin resistencia total al agua</li>
+          <li>No apta para archivo permanente</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUENTES -->
+  <section class="sources-section">
+    <h3>Fuentes y referencias</h3>
+    <div class="src-group">
+      <h4>Oficiales y primarias</h4>
+      <ul>
+        <li>Pilot Corporation — 100th Anniversary: <a href="https://www.pilot.co.jp/100th/en/story/" target="_blank">pilot.co.jp/100th/en/story/</a></li>
+        <li>Pilot Pen Australia — Iroshizuku Luxury: <a href="https://pilotpen.com.au/blog/iroshizuku-luxury-in-every-drop" target="_blank">pilotpen.com.au/blog/iroshizuku-luxury-in-every-drop</a></li>
+        <li>Bookbinders Design — Introduction to Pilot Inks: <a href="https://www.bookbindersdesign.com.au/blogs/latest/introduction-to-pilot-inks" target="_blank">bookbindersdesign.com.au</a></li>
+        <li>Wikipedia — Pilot Pen Corporation: <a href="https://en.wikipedia.org/wiki/Pilot_(pen_company)" target="_blank">en.wikipedia.org/wiki/Pilot_(pen_company)</a></li>
+        <li>Hamilton Pen Company — Pilot history: <a href="https://www.hamiltonpens.com" target="_blank">hamiltonpens.com</a></li>
+      </ul>
+    </div>
+    <div class="src-group">
+      <h4>Reseñas verificadas de la tinta</h4>
+      <ul>
+        <li>Mountain of Ink — Ink Review #187: <a href="https://mountainofink.com/blog/pilot-iroshizuku-tsukushi" target="_blank">mountainofink.com</a></li>
+        <li>Inkxplorations — Tsukushi (con cromatografía): <a href="https://inkxplorations.wordpress.com/2018/09/15/ink-review-pilot-iroshizuku-tsukushi/" target="_blank">inkxplorations.wordpress.com</a></li>
+        <li>Carpe David — Iroshizuku Tsukushi: <a href="https://www.carpedavid.com/blog/2014/10/1/ink-review-iroshizuku-tsukushi/" target="_blank">carpedavid.com</a></li>
+        <li>Well-Appointed Desk: <a href="https://www.wellappointeddesk.com/2018/09/ink-review-pilot-iroshizuku-tsukushi/" target="_blank">wellappointeddesk.com</a></li>
+        <li>Fountain Pen Pharmacist #737: <a href="https://www.fountainpenpharmacist.com/2022/12/ink-review-737-pilot-iroshizuku-tsukushi.html" target="_blank">fountainpenpharmacist.com</a></li>
+        <li>Pen Chalet — Tsukushi review: <a href="https://www.penchalet.com/blog/pilot-iroshizuku-ysukushi-ink/" target="_blank">penchalet.com</a></li>
+        <li>Pen Chalet — Sui-Gyoku (descatalogación): <a href="https://www.penchalet.com/blog/pilot-iroshizuku-sui-gyoku-ink-review-weekly-fountain-pen-ink-review/" target="_blank">penchalet.com/sui-gyoku</a></li>
+        <li>Getting Down To Earth — Iroshizuku Part 2: <a href="https://everythinkelse.wordpress.com/2016/01/26/ink-test-library-pilot-iroshizuku-inks-part-2-of-4-getting-down-to-earth/" target="_blank">everythinkelse.wordpress.com</a></li>
+        <li>Follow My Pen — Complete Iroshizuku overview: <a href="https://www.followmypenblog.com/a-complete-overview-of-all-pilot-iroshizuku-inks/" target="_blank">followmypenblog.com</a></li>
+        <li>Unsharpen: <a href="https://unsharpen.com/ink/pilot-iroshizuku-tsukushi/" target="_blank">unsharpen.com</a></li>
+        <li>Fountain Pen Companion: <a href="https://www.fountainpencompanion.com/brands/248-pilot/inks/636-pilot-iroshizuku-tsukushi" target="_blank">fountainpencompanion.com</a></li>
+      </ul>
+    </div>
+    <div class="src-group">
+      <h4>La planta y su cultura</h4>
+      <ul>
+        <li>Specialty Produce — Tsukushi: <a href="https://specialtyproduce.com/produce/Tsukushi_11500.php" target="_blank">specialtyproduce.com</a></li>
+        <li>Wild in Japan — Horsetail profile: <a href="https://wildinjapan.wordpress.com/2012/05/09/quick-plant-profile-horsetail/" target="_blank">wildinjapan.wordpress.com</a></li>
+        <li>The Japans — Signs of spring, Tsukushi: <a href="https://thejapans.org/2014/03/05/signs-of-spring-field-horsetail-or-tsukushi/" target="_blank">thejapans.org</a></li>
+        <li>El Rincón del Haiku — haiku con 土筆: <a href="https://nueva.elrincondelhaiku.org/" target="_blank">nueva.elrincondelhaiku.org</a></li>
+        <li>Kigo Database — 500 Essential Japanese Seasonal Words</li>
+      </ul>
+    </div>
+  </section>
+
+</div><!-- /wrap -->
+</main>
+
+<!-- VEREDICTO -->
+<section class="verdict">
+  <div class="verdict-inner">
+    <div class="verdict-left">
+      <h2>El marrón que merecía quedarse</h2>
+      <p>Kiyomi Hasegawa eligió el <em>tsukushi</em> —el pincel de tierra que aparece puntual cada marzo para anunciar que el invierno ha terminado— como uno de los fenómenos naturales japoneses que quiso capturar en un frasco. Tardó cinco años en desarrollarlo y quince en demostrarlo. Su descatalogación sigue siendo, años después, la decisión de Pilot que la comunidad ha perdonado menos. Algunas cosas no se improvisan.</p>
+    </div>
+    <div class="verdict-scores">
+      <div class="vs-row">
+        <span class="vs-label">Color y carácter</span>
+        <div class="vs-bar"><div class="vs-fill" style="width:92%"></div></div>
+        <span class="vs-num">9.2</span>
+      </div>
+      <div class="vs-row">
+        <span class="vs-label">Sheen</span>
+        <div class="vs-bar"><div class="vs-fill" style="width:72%"></div></div>
+        <span class="vs-num">7.2</span>
+      </div>
+      <div class="vs-row">
+        <span class="vs-label">Comportamiento</span>
+        <div class="vs-bar"><div class="vs-fill" style="width:88%"></div></div>
+        <span class="vs-num">8.8</span>
+      </div>
+      <div class="vs-row">
+        <span class="vs-label">Versatilidad</span>
+        <div class="vs-bar"><div class="vs-fill" style="width:90%"></div></div>
+        <span class="vs-num">9.0</span>
+      </div>
+      <div class="vs-row">
+        <span class="vs-label">Valor cultural</span>
+        <div class="vs-bar"><div class="vs-fill" style="width:95%"></div></div>
+        <span class="vs-num">9.5</span>
+      </div>
+      <div class="vs-row">
+        <span class="vs-label">Accesibilidad</span>
+        <div class="vs-bar"><div class="vs-fill" style="width:28%"></div></div>
+        <span class="vs-num">2.8</span>
+      </div>
+      <div class="vs-row vs-row--global">
+        <span class="vs-label">Global</span>
+        <div class="vs-bar"><div class="vs-fill" style="width:87%"></div></div>
+        <span class="vs-num">8.7</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div class="wrap">
+  <footer class="article-footer">
+    <div class="footer-kanji">色彩雫</div>
+    <p class="footer-text">
+      Pilot Iroshizuku Tsukushi · 土筆 · "El pincel de tierra"<br>
+      Pilot Corporation · Tokio, Japón · 50 ml / 15 ml · Descatalogada 2022<br>
+      <em>Porque hay tintas que merecen ser recordadas.</em>
+    </p>
+  </footer>
+</div>
+
+</body>
+</html>
